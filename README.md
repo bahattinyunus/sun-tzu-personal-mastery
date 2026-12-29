@@ -1,8 +1,5 @@
 # Sun-Tzu Mastery: Kişisel Gelişim ve Stratejik Bilgelik 🏮
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Sun Tzu Mastery Header](docs/assets/header.png)
 
 <div align="center">
